@@ -1,0 +1,33 @@
+{
+  "generationParameters": {
+    "generationDate": "Sat Sep 13 2025 11:03:15 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "OData URL",
+    "metadataFilename": "",
+    "serviceUrl": "https://services.odata.org/V3/Northwind/Northwind.svc/",
+    "appName": "fiori_elements_northwind",
+    "appTitle": "List report northwind customers",
+    "appDescription": "This is a demo Fiori elements app based on free odata service for testing the bas joule",
+    "appNamespace": "sap.mpc",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.140.0",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": true,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.18.6",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Customers"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "Orders"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
