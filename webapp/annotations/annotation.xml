@@ -14,7 +14,7 @@
     </edmx:Reference>
     <edmx:DataServices>
         <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="local">
-            <Annotations Target="NorthwindModel.Customers" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+            <Annotations Target="NorthwindModel.Customer" xmlns="http://docs.oasis-open.org/odata/ns/edm">
                 <Annotation Term="UI.LineItem">
                     <Collection>
                         <Record Type="UI.DataField">

@@ -134,7 +134,7 @@
               "type": "ResponsiveTable"
             },
             "dataLoadSettings": {
-              "loadDataOnAppLaunch": true
+              "loadDataOnAppLaunch": "always"
             }
           }
         },
