@@ -147,12 +147,11 @@
             },
             "pages": {
               "ObjectPage|Orders": {
-                "navigationProperty": "Orders",
-                "entitySet": "Orders",
-                "defaultLayoutTypeIfExternalNavigation": "MidColumnFullScreen",
                 "component": {
                   "name": "sap.suite.ui.generic.template.ObjectPage"
-                }
+                },
+                "entitySet": "Orders",
+                "defaultLayoutTypeIfExternalNavigation": "MidColumnFullScreen"
               }
             }
           }
